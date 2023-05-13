@@ -15,3 +15,8 @@ Trying to enhance my technical documentation skills.
 ![wp8799159-jujutsu-kaisen-computer-wallpapers](https://github.com/Mari-Chris/Tech/assets/133480007/6f5bd031-ce1c-4828-bf7a-5162e53d6019)
 
 [Use this format to be mailed directly](mailto:chris.20maria@gmail.com)
+
+## Table of Contents (TOC)
+
+1. [My Topic Title](#My-Topic-Title)
+2. [My topic subtitle](#my-topic-subtitle)

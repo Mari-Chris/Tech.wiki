@@ -13,3 +13,5 @@ Trying to enhance my technical documentation skills.
 | Cola | Pepsi | Limca | Fanta |
 
 ![wp8799159-jujutsu-kaisen-computer-wallpapers](https://github.com/Mari-Chris/Tech/assets/133480007/6f5bd031-ce1c-4828-bf7a-5162e53d6019)
+
+[I'm an inline-style link](mailto:chris.20maria@gmail.com)

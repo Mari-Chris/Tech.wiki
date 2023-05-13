@@ -18,5 +18,5 @@ Trying to enhance my technical documentation skills.
 
 ## Table of Contents (TOC)
 
-1. [My Topic Title](#My-Topic-Title)
+1. [My Topic Title](#My-Topic-Title) **Add hyphens in between the topic titles. Use the correct name of the title so that once you click it, it will go to the desired heading**
 2. [My topic subtitle](#my-topic-subtitle)

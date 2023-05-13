@@ -1,4 +1,4 @@
-# Welcome to the Tech wiki!
+# Welcome to the sample technical documentation!
 
 ## Hello World!
 

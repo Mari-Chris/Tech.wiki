@@ -11,3 +11,5 @@ Trying to enhance my technical documentation skills.
 | Cake | Pie | Sugar | Chocolate |
 | Biryani | Chicken curry | Potato | Smoothie |
 | Cola | Pepsi | Limca | Fanta |
+
+![wp8799159-jujutsu-kaisen-computer-wallpapers](https://github.com/Mari-Chris/Tech/assets/133480007/6f5bd031-ce1c-4828-bf7a-5162e53d6019)

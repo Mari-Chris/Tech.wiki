@@ -16,6 +16,9 @@ Trying to enhance my technical documentation skills.
 
 [Use this format to be mailed directly](mailto:chris.20maria@gmail.com)
 
+<div align="left"><a href="https://www.youtube.com/watch?v=V8jCcnTx3yw"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a></div>
+
 ## Table of Contents (TOC)
 
 1. [My Topic Title](#My-Topic-Title) **Add hyphens in between the topic titles. Use the correct name of the title so that once you click it, it will go to the desired heading**
@@ -24,7 +27,6 @@ Trying to enhance my technical documentation skills.
 ### Youtube videos
 
 <div align="left">
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
-" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+<a href="https://www.youtube.com/watch?v=V8jCcnTx3yw"><img src="https://img.youtube.com/vi/v=V8jCcnTx3yw.jpg"style="width=100%;">
+</a>
 </div>

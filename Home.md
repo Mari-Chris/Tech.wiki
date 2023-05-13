@@ -20,3 +20,10 @@ Trying to enhance my technical documentation skills.
 
 1. [My Topic Title](#My-Topic-Title) **Add hyphens in between the topic titles. Use the correct name of the title so that once you click it, it will go to the desired heading**
 2. [My topic subtitle](#my-topic-subtitle)
+
+### Youtube videos
+
+<div align="left">
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a></div>

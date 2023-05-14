@@ -30,3 +30,14 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a></div>
 <a href="https://www.youtube.com/watch?v=V8jCcnTx3yw"><img src="https://img.youtube.com/vi/v=V8jCcnTx3yw.jpg"style="width=100%;">
 </a>
 </div>
+
+#### Seven Common Information Types
+
+- Concept
+- Procedure
+- Process
+- Principle
+- Fact
+- Structure &
+- Classification
+
